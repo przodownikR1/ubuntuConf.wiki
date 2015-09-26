@@ -1,0 +1,1 @@
+sudo apt-get install gitk giggle git-cola git-gui gitg 
